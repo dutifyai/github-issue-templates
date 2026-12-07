@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: How these templates work
+    url: https://roadmarq.ai/github-issue-template/
+    about: Field-by-field notes and common mistakes. Replace this link with your own Discussions or help page.
